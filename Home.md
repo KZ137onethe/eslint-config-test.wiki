@@ -28,8 +28,6 @@ export default antfu(
       // 需要分号
       semi: true,
     },
-    javascript: undefined,
-    ...typescript("on"),
   },
   {
     rules: {
