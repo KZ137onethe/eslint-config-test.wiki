@@ -4,8 +4,14 @@
 
 需要安装 eslint 和 @antfu/eslint-config 这两个库
 
+```shell
+pnpm add eslint @antfu/eslint-confi -D
+```
 
 ## Typescript
 
-[简易版配置]()
+* 简易版配置
+
+```javascript
+```
 
