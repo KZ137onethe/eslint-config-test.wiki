@@ -10,7 +10,7 @@ pnpm add eslint @antfu/eslint-confi -D
 
 ## Typescript
 
-* 简易版配置
+### 简易版配置
 
 ```javascript
 import antfu from "@antfu/eslint-config";
@@ -18,7 +18,6 @@ import antfu from "@antfu/eslint-config";
 export default antfu(
   {
     type: "app", // 按情况选择 app 或者 lib
-    // 忽略检查的文件
     ignores: [],
     gitignore: true,
     stylistic: {
